@@ -9,7 +9,7 @@ app.use(bodyParser.json());
 const ACCESS_TOKEN = "PASTE_YOUR_FULL_TOKEN_HERE";
 
 // 🔥 SMARTFLO API
-const URL = "https://api.smartflo.tatatelebusiness.com/v1/whatsapp/message";
+const URL = "https://api-smartflo.tatatelebusiness.com/v1/whatsapp/message";
 
 // 🚀 ROUTE
 app.post("/send", async (req, res) => {
